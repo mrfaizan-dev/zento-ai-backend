@@ -1,5 +1,11 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:134E4A,100:0D9488&height=220&section=header&text=GENTS%20AI%20CONCIERGE&fontSize=40&fontColor=F8FAFC&fontAlignY=36&desc=Agentic%20AI%20%7C%20RAG%20%7C%20Grooming%20%26%20Wholesale&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="GENTS AI Concierge banner" />
+  <div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,45:134E4A,100:0D9488&amp;height=220&amp;section=header&amp;text=GENTS%20AI%20CONCIERGE&amp;fontSize=40&amp;fontColor=F8FAFC&amp;fontAlignY=36&amp;desc=Agentic%20AI%20%7C%20RAG%20%7C%20Grooming%20%26%20Wholesale&amp;descAlignY=58&amp;descSize=16&amp;animation=fadeIn"
+    width="100%"
+    alt="GENTS AI Concierge — Agentic AI, RAG, Grooming and Wholesale"
+  />
+</div>
   <br />
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&pause=1200&color=0D9488&center=true&vCenter=true&width=780&lines=An+LLM-powered+grooming+and+wholesale+assistant;Business-grounded+answers+with+local+document+retrieval;Python+%7C+FastAPI+%7C+LangGraph+%7C+Groq" alt="Animated project tagline" />
   <br /><br />

@@ -1,11 +1,11 @@
 <div align="center">
-  <div align="center">
+<p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,45:134E4A,100:0D9488&amp;height=220&amp;section=header&amp;text=GENTS%20AI%20CONCIERGE&amp;fontSize=40&amp;fontColor=F8FAFC&amp;fontAlignY=36&amp;desc=Agentic%20AI%20%7C%20RAG%20%7C%20Grooming%20%26%20Wholesale&amp;descAlignY=58&amp;descSize=16&amp;animation=fadeIn"
+    src="./gents-ai-concierge-animated.svg"
+    alt="GENTS AI Concierge — Animated Banner"
     width="100%"
-    alt="GENTS AI Concierge — Agentic AI, RAG, Grooming and Wholesale"
   />
-</div>
+</p>
   <br />
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&pause=1200&color=0D9488&center=true&vCenter=true&width=780&lines=An+LLM-powered+grooming+and+wholesale+assistant;Business-grounded+answers+with+local+document+retrieval;Python+%7C+FastAPI+%7C+LangGraph+%7C+Groq" alt="Animated project tagline" />
   <br /><br />
@@ -33,7 +33,6 @@ The backend combines a **LangGraph ReAct agent**, a **Groq-hosted LLM**, **LangC
     <img src="https://cdn.dribbble.com/userupload/32362451/file/still-964956b01c383c79d1540d5d02dacdbd.gif?resize=400x0" width="240" alt="Decorative animated virtual-assistant visual" />
   </a>
   <br />
-  <sub>Decorative assistant animation, not a screenshot of the GENTS application. Visual inspiration: <a href="https://dribbble.com/boroskograzina/collections/7109925-Voice-assistant">Dribbble voice-assistant collection</a>.</sub>
 </div>
 
 <div align="center">
